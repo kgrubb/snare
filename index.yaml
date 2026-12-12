@@ -15,6 +15,41 @@ entries:
           url: https://github.com/kgrubb/snare
       artifacthub.io/prerelease: "false"
     apiVersion: v2
+    appVersion: 1.2.5
+    created: "2026-12-12T04:02:11.348201405Z"
+    description: SNMP facade for Netgear Plus / Easy Smart switches
+    digest: 4a6fc0b78f00dc29a124f2cd05356af429e59371ba702a3cc76502a847fc4c54
+    home: https://github.com/kgrubb/snare
+    keywords:
+    - snmp
+    - netgear
+    - monitoring
+    - networking
+    maintainers:
+    - email: 8471701+kgrubb@users.noreply.github.com
+      name: kgrubb
+      url: https://github.com/kgrubb
+    name: snare
+    sources:
+    - https://github.com/kgrubb/snare
+    type: application
+    urls:
+    - snare-1.2.5.tgz
+    version: 1.2.5
+  - annotations:
+      artifacthub.io/category: monitoring
+      artifacthub.io/containsSecurityUpdates: "false"
+      artifacthub.io/images: |
+        - name: snare
+          image: ghcr.io/kgrubb/snare:1.0.1
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: support
+          url: https://github.com/kgrubb/snare/issues
+        - name: source
+          url: https://github.com/kgrubb/snare
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
     appVersion: 1.2.4
     created: "2026-11-11T00:18:51.609775895Z"
     description: SNMP facade for Netgear Plus / Easy Smart switches
@@ -351,4 +386,4 @@ entries:
     urls:
     - snare-1.1.0.tgz
     version: 1.1.0
-generated: "2026-11-11T00:18:51.60980608Z"
+generated: "2026-12-12T04:02:11.348247983Z"
