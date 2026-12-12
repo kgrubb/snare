@@ -1,0 +1,56 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/category: monitoring
+  artifacthub.io/containsSecurityUpdates: "false"
+  artifacthub.io/images: |
+    - name: snare
+      image: ghcr.io/kgrubb/snare:1.0.1
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: |
+    - name: support
+      url: https://github.com/kgrubb/snare/issues
+    - name: source
+      url: https://github.com/kgrubb/snare
+  artifacthub.io/prerelease: "false"
+apiVersion: v2
+appVersion: 1.2.5
+description: SNMP facade for Netgear Plus / Easy Smart switches
+home: https://github.com/kgrubb/snare
+keywords:
+- - snmp
+- - netgear
+- - monitoring
+- - networking
+maintainers:
+- - email: 8471701+kgrubb@users.noreply.github.com
+  name: kgrubb
+  url: https://github.com/kgrubb
+name: snare
+sources:
+- - https://github.com/kgrubb/snare
+type: application
+version: 1.2.5
+
+...
+files:
+  snare-1.2.5.tgz: sha256:4a6fc0b78f00dc29a124f2cd05356af429e59371ba702a3cc76502a847fc4c54
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrHMc+CRDKmZpzOV9F/UUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnQGJZ8GmzR3aMvvTWkViM32NEtmfjJZVPJrugiknhWDkW
+IQSvtJU4T9rU7cDr+P7KmZpzOV9F/QAAXxMP/3Qj2KiWhpk+3fTk0uiXkj1G1ASr
+4MjkUKXlb1U7nsm13kNeGSTgdB9FKDogkvP3ikzSYUg1cs27aVLp74uLF+SLnGxS
+5KhzkhDLQLftk5ggI9ZCPtBR92tn8/HAWrMZm6PSrWoVyQWN/IIG7ojzEnth81Un
+B+XpqVOGnmF0c4aiDpeVCNrhZBbEoB3iI2vjBe47ykRZWdLzZcJJjCBbU0E47pLK
+2HRbtAQC4Kd7bA8Oln0S5cpvKxulFO9gxmsMr6geHCivpS3RMDg3y5sgIXgIr7QW
+MiR4a2TO6JoFx0S8cVZlRvOasUJhKCKHW5GZUrzidJ22yA6LKJba5jxCRqOWvFox
++WKV9LhYx9LmIrf4t7DrUyEIYy7HqzNLNzOeTgKKZgzW6DzKWzFt3jXnRNzxNoku
+MmRC5yBpHlN1fa2/951qlFY2X3rZFowGvSBmq4nqi0ClwpouhGbqoki8HHb1FKV6
+ZT+pdHtPvxAezsgujZwAYunh3mfRB/rvxOlK9tO34yifuuTBdVmQ6YCxQscn5NLY
+DGtbE+j/MxyDlf4UHzkLQOf0U2ltuZwBwLslKjSyHozZBGsAhqE1XYjbJvAK6ar1
+nDvR+cVql/HL8AnEMhuaqIuIGMvKKWyIb6HAbq9UXVdYzYIqZz6HFXI68SEv5p8c
+k5BjgUmaiRKQQfMi
+-----END PGP SIGNATURE-----
